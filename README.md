@@ -9,7 +9,7 @@
 
 ## 在线试玩
 
-GitHub Pages 启用后，试玩地址为：
+点击下面链接即可在线试玩：
 
 https://one-ccluo.github.io/activity-interaction-games/
 
@@ -28,3 +28,4 @@ https://one-ccluo.github.io/activity-interaction-games/
 ## 许可证
 
 本项目代码采用 MIT License，详见 [LICENSE](LICENSE)。
+
